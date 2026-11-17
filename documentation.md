@@ -453,6 +453,48 @@ Send contact info (contactName, contactAvatar) to the conference to be display w
 }
 ```
 
+#### 11. blockContactCamera
+
+Allow host to block contact's camera
+
+```kotlin
+val mapArgs = mapOf("contactId" to "123")
+methodChannel?.invokeMethod("blockContactCamera", mapArgs, null)
+
+```
+
+
+#### 12. unblockContactCamera
+
+Allow host to unblock contact's camera
+
+```kotlin
+val mapArgs = mapOf("contactId" to "123")
+methodChannel?.invokeMethod("unblockContactCamera", mapArgs, null)
+
+```
+
+#### 13. blockContactMicrophone
+
+Allow host to block contact's microphone
+
+```kotlin
+val mapArgs = mapOf("contactId" to "123")
+methodChannel?.invokeMethod("blockContactMicrophone", mapArgs, null)
+
+```
+
+
+#### 14. unblockContactMicrophone
+
+Allow host to unblock contact's microphone
+
+```kotlin
+val mapArgs = mapOf("contactId" to "123")
+methodChannel?.invokeMethod("unblockContactMicrophone", mapArgs, null)
+
+```
+
 ---
 
 ### Events (Flutter to Native Listener)
@@ -768,6 +810,67 @@ let friendList: [[String: String]] = [
 ]
 
 FlutterManager.shared.channel?.invokeMethod("onResponseFriendList", arguments: friendList)
+```
+
+#### 10. onRequestContactInfo
+
+Send contact info (contactName, contactAvatar) to the conference to be display within the UI instead of name, avatar that your friend set when they join conference.
+```swift
+case "onRequestContactInfo":
+    // 1. Lấy contactId từ arguments (Flutter MethodCall)
+    let args = call.arguments as? [String: Any]
+    let contactId = args?["contactId"] as? String ?? ""
+    print("DemoApp: onRequestContactInfo with contactId = \(contactId)")
+    
+    // Báo cho Flutter biết native đã nhận request thành công
+    result(nil)
+
+    // 2. Tìm contact trùng khớp
+    let contact = mockupContactList.first(where: { $0["contactId"] == contactId })
+
+    self?.channel?.invokeMethod("onResponseContactInfo", arguments: contact)
+```
+
+#### 11. blockContactCamera
+
+Allow host to block contact's camera
+
+```swift
+let mapArgs: [String: Any] = ["contactId": "123"]
+FlutterManager.shared.channel?.invokeMethod("blockContactCamera", arguments: mapArgs)
+
+```
+
+
+#### 12. unblockContactCamera
+
+Allow host to unblock contact's camera
+
+```swift
+let mapArgs: [String: Any] = ["contactId": "123"]
+FlutterManager.shared.channel?.invokeMethod("unblockContactCamera", arguments: mapArgs)
+
+```
+
+#### 13. blockContactMicrophone
+
+Allow host to block contact's microphone
+
+```swift
+let mapArgs: [String: Any] = ["contactId": "123"]
+FlutterManager.shared.channel?.invokeMethod("blockContactMicrophone", arguments: mapArgs)
+
+```
+
+
+#### 14. unblockContactMicrophone
+
+Allow host to unblock contact's microphone
+
+```swift
+let mapArgs: [String: Any] = ["contactId": "123"]
+FlutterManager.shared.channel?.invokeMethod("unblockContactMicrophone", arguments: mapArgs)
+
 ```
 
 ---
