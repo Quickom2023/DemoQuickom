@@ -28,6 +28,7 @@
 #import "FlutterRTCMediaRecorder.h"
 #import "FlutterRTCMediaStream.h"
 #import "FlutterRTCPeerConnection.h"
+#import "FlutterRTCPipController.h"
 #import "FlutterRTCVideoPlatformView.h"
 #import "FlutterRTCVideoPlatformViewController.h"
 #import "FlutterRTCVideoPlatformViewFactory.h"

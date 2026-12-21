@@ -171,13 +171,6 @@
           }
         },
         {
-          "group": "com.tekartik.sqflite",
-          "module": "sqflite_android_debug",
-          "version": {
-            "requires": "1.0"
-          }
-        },
-        {
           "group": "io.flutter.plugins.videoplayer",
           "module": "video_player_android_debug",
           "version": {
@@ -196,11 +189,11 @@
         {
           "name": "flutter_debug-1.0.aar",
           "url": "flutter_debug-1.0.aar",
-          "size": 39092817,
-          "sha512": "f6e54b09df3a53146dd488ed319df02be07d24e9fae137c268b8edd5edf61920fb4adad9a1f2a10ad72c7ae06143bd65f75a0272e68709c3ab5084b88f1e8255",
-          "sha256": "2460aead6e973d3ffefb5f31bfd75d423328679235a3fd0946127e1e2a9c73a4",
-          "sha1": "f327f42f9db6d5b9fd0ed37af4bf3902a4e19d52",
-          "md5": "9bf567c720eaa0d39ac5f03abf6c0443"
+          "size": 38790664,
+          "sha512": "cc5d90e574fc91efe0c7f030648dc1450616fe8b4e466a078ceb424c964d0cce3a26515bff7c0cef0c5c4ab3dda62e7fe45132c1b13d621042857d9dd13efe62",
+          "sha256": "9cc56b1530c58c0f4f01f5aeb5624ba65d887e452ecb603a9b3a177b0028bfa9",
+          "sha1": "bbdf19897eab21631e8d9c64fda8af99c6666bc7",
+          "md5": "e7df62ebb16fdb6320c13a91a19c7abd"
         }
       ]
     },
@@ -361,13 +354,6 @@
           }
         },
         {
-          "group": "com.tekartik.sqflite",
-          "module": "sqflite_android_debug",
-          "version": {
-            "requires": "1.0"
-          }
-        },
-        {
           "group": "io.flutter.plugins.videoplayer",
           "module": "video_player_android_debug",
           "version": {
@@ -386,11 +372,11 @@
         {
           "name": "flutter_debug-1.0.aar",
           "url": "flutter_debug-1.0.aar",
-          "size": 39092817,
-          "sha512": "f6e54b09df3a53146dd488ed319df02be07d24e9fae137c268b8edd5edf61920fb4adad9a1f2a10ad72c7ae06143bd65f75a0272e68709c3ab5084b88f1e8255",
-          "sha256": "2460aead6e973d3ffefb5f31bfd75d423328679235a3fd0946127e1e2a9c73a4",
-          "sha1": "f327f42f9db6d5b9fd0ed37af4bf3902a4e19d52",
-          "md5": "9bf567c720eaa0d39ac5f03abf6c0443"
+          "size": 38790664,
+          "sha512": "cc5d90e574fc91efe0c7f030648dc1450616fe8b4e466a078ceb424c964d0cce3a26515bff7c0cef0c5c4ab3dda62e7fe45132c1b13d621042857d9dd13efe62",
+          "sha256": "9cc56b1530c58c0f4f01f5aeb5624ba65d887e452ecb603a9b3a177b0028bfa9",
+          "sha1": "bbdf19897eab21631e8d9c64fda8af99c6666bc7",
+          "md5": "e7df62ebb16fdb6320c13a91a19c7abd"
         }
       ]
     },
@@ -406,11 +392,11 @@
         {
           "name": "flutter_debug-1.0-sources.jar",
           "url": "flutter_debug-1.0-sources.jar",
-          "size": 1699,
-          "sha512": "9a08ae75e5dc783f8167f032fcb25197818881e3e058aaf8d789a0f82d322cd686fd5bb751e24f91ee70056770bd531edef224606d97d30bfd838683f3f0495a",
-          "sha256": "ce1128c8701f2ed7e2ae9320b97440425633074164c3793a7cedf0729d3223ae",
-          "sha1": "f1833b704da679c74496e196170fcfc8a11c7cf9",
-          "md5": "f4502de154297c7c5f2de19953ef6b35"
+          "size": 1673,
+          "sha512": "99babba9ea63c41678078803cdb86f71f46c4d200438823b625c7b3bc3cdd1cedd9c8265ef11527812e2506b495f83f2044f46f501b42c7684e582fc78e9d3ed",
+          "sha256": "24458c25df86b6a5ae5a1d8112f8b4897450b1241e4e301f6985d6ade4714590",
+          "sha1": "1e500c175585f059bfd55e1961c43ff244f1ecf8",
+          "md5": "73d52a94b42a43990e16513b6a1864e8"
         }
       ]
     },

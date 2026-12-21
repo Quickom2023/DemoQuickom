@@ -68,6 +68,10 @@
 		<data>
 		6vyTAKF9wMgFdCpL8OzYSKxLrGs=
 		</data>
+		<key>Headers/FlutterRTCPipController.h</key>
+		<data>
+		R36ivSFiXg+jdcxcsclyr7uh7KA=
+		</data>
 		<key>Headers/FlutterRTCVideoPlatformView.h</key>
 		<data>
 		QP9GTRKUQJBIpyXS65ltZS1QS+8=
@@ -118,7 +122,7 @@
 		</data>
 		<key>Headers/flutter_webrtc-umbrella.h</key>
 		<data>
-		TsHWhkN3zMwxva2C4BpwPWTDh38=
+		+0oFTSfUnPayTH9M8O9wiQ7nDJE=
 		</data>
 		<key>Headers/media_stream_interface.h</key>
 		<data>
@@ -126,7 +130,7 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		sFZ7uKDAc2+6/LP9P7RKWi/u3cE=
+		vRH7+snKcNfg7+2FPMuo1JKGXKo=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -247,6 +251,13 @@
 			Z03wkKdiePL/ZXof8nLG065DGpUe0R2AnvLCZc4vuww=
 			</data>
 		</dict>
+		<key>Headers/FlutterRTCPipController.h</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			ZS3Mzzybqg6eggYac3Bs/UN3oXwuKEgg/iWfu1W8zFY=
+			</data>
+		</dict>
 		<key>Headers/FlutterRTCVideoPlatformView.h</key>
 		<dict>
 			<key>hash2</key>
@@ -335,7 +346,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			IktfEQxaDFC9Lp1dzbrVVT1c0MTdFxEnR0agYhySpj8=
+			jaJVwWWNTC7WNaGICVpHBO7HE6c+KmicUOwoDkKcfpM=
 			</data>
 		</dict>
 		<key>Headers/media_stream_interface.h</key>

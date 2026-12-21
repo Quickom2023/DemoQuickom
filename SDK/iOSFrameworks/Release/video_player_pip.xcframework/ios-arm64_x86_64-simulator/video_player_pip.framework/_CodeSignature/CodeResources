@@ -6,7 +6,7 @@
 	<dict>
 		<key>Headers/video_player_pip-Swift.h</key>
 		<data>
-		lRjjPbrMOBOnMU2QT239UPMCnS0=
+		fU5VCduZNg/518PAnvd9V7YXVBY=
 		</data>
 		<key>Headers/video_player_pip-umbrella.h</key>
 		<data>
@@ -14,7 +14,7 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		vqH5YbTgVAx1/Jb0sS6fQGVT5fA=
+		s31lWjpZ+eHKr5ZTRPO+OK5KRxo=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -22,11 +22,11 @@
 		</data>
 		<key>Modules/video_player_pip.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo</key>
 		<data>
-		umiZr3KKL/5k6ppRb58lrS4B5Bo=
+		9ixUu3U9UrHqk7l3uqd2/08PJ7Y=
 		</data>
 		<key>Modules/video_player_pip.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo</key>
 		<data>
-		1F2jesDDTYym/51N2UK82NDv14s=
+		BezkbDoBWnByIutb2saogUkwPWM=
 		</data>
 		<key>Modules/video_player_pip.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
@@ -34,19 +34,19 @@
 		</data>
 		<key>Modules/video_player_pip.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		KJyRVoRwNYlALEfp5HkxM6DcI4g=
+		oYGxspd/HKeC/ELOdh5634pkztM=
 		</data>
 		<key>Modules/video_player_pip.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		A5okhfV1VmOPyJUwGmcWDpEn7v4=
+		0+9Cwep0N6zKv62nfuiERBoEZy0=
 		</data>
 		<key>Modules/video_player_pip.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		KJyRVoRwNYlALEfp5HkxM6DcI4g=
+		oYGxspd/HKeC/ELOdh5634pkztM=
 		</data>
 		<key>Modules/video_player_pip.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		3DDUuXnMYYW+E3VrHi7pKLIMRs8=
+		s/j5FthJyHgogYv0PveGHNE9D4s=
 		</data>
 		<key>Modules/video_player_pip.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
@@ -54,19 +54,19 @@
 		</data>
 		<key>Modules/video_player_pip.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		OGyW6D/gsQD6/2uxqvFpnNsbYPc=
+		vxSmZJlqL9J6dWRjKqXVzzItfKs=
 		</data>
 		<key>Modules/video_player_pip.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		VpOGL5MIXRV4wp490jP8+KIxwu4=
+		W62BdWaTsgxZMsjB55JZ03Lp7I0=
 		</data>
 		<key>Modules/video_player_pip.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		OGyW6D/gsQD6/2uxqvFpnNsbYPc=
+		vxSmZJlqL9J6dWRjKqXVzzItfKs=
 		</data>
 		<key>Modules/video_player_pip.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		eS0ZXEvlwooOnnKn837XojFFr0E=
+		/2PEe7XdgEbtYbUeG+aDxAaCACg=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -75,7 +75,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			9zqCqbn+v3k+jizKx8XzfYGWbPJPd/nFgXiTlx3B1OY=
+			lIKon5i3AXIo+JpOYi42GwaiirqBQEOt1cn5V9tHpSg=
 			</data>
 		</dict>
 		<key>Headers/video_player_pip-umbrella.h</key>
@@ -96,14 +96,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			rChvw4rjuMIAKMWnhKqqg4Y9ee/jPWhAwfHs1xumt54=
+			HohCnIlbEJimhhMqrlDjqNRCY7N+czlmuEni5tXxty8=
 			</data>
 		</dict>
 		<key>Modules/video_player_pip.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			UpWXWvzG5u0uhycWvw8d7tgbHqwsjI5BqshXQykO3JE=
+			AyNzqmcyIyZvCbuHRjzPKLdv8IxPUtc+Qhz5USiU2/w=
 			</data>
 		</dict>
 		<key>Modules/video_player_pip.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
@@ -117,28 +117,28 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			FyLiA19aNRrRsMYf2w7BnibGH4ip12KkpCnpTSgu3PY=
+			Jf6mH6bTBFb4+GiWvQKPuw/1VyMgwQj2e1JTZBDuzgw=
 			</data>
 		</dict>
 		<key>Modules/video_player_pip.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Se0Tebx84jB5OT+HxYKEkEfT+7Fa5PuGpW6zlSDZbfI=
+			JE5txMMKHOj8Z+uQxrzk/T+AV6L/ZfxATjp3RKDfRPU=
 			</data>
 		</dict>
 		<key>Modules/video_player_pip.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			FyLiA19aNRrRsMYf2w7BnibGH4ip12KkpCnpTSgu3PY=
+			Jf6mH6bTBFb4+GiWvQKPuw/1VyMgwQj2e1JTZBDuzgw=
 			</data>
 		</dict>
 		<key>Modules/video_player_pip.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			X7USn775nHsEbvB0+LpdNmo0+ra536SgaaJDtUayPro=
+			fI6VwDFh78KpHTEzBwbxHj3TEEg9RY8HYnArQwR6DpY=
 			</data>
 		</dict>
 		<key>Modules/video_player_pip.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
@@ -152,28 +152,28 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			xYBa15o+tPUYJf1gNhAVW4gf1FVcQUFe6VftLqw25E4=
+			aI3DKAQBsbtY9YkegbOKU99x+t5b7XwlhqaLp7Q4cyk=
 			</data>
 		</dict>
 		<key>Modules/video_player_pip.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			PjT1nsjHKSsN7aGFPGI3fuY19XlNLDNfynz94gSovdc=
+			n7tNcFkvIo+Gzj7822sJPh0ym9qc4G3f22+3NeH4VkY=
 			</data>
 		</dict>
 		<key>Modules/video_player_pip.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			xYBa15o+tPUYJf1gNhAVW4gf1FVcQUFe6VftLqw25E4=
+			aI3DKAQBsbtY9YkegbOKU99x+t5b7XwlhqaLp7Q4cyk=
 			</data>
 		</dict>
 		<key>Modules/video_player_pip.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			C3MabhL/ZXHzWcNgjC+SArcvI2iz0+qFFPmDOF/IMDw=
+			ezd34fzXfrS7jR4r+x+W/mHXJIvw/WZy2Mpqc6ZPxGY=
 			</data>
 		</dict>
 	</dict>

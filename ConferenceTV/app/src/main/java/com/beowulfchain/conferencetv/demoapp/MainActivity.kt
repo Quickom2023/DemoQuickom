@@ -418,7 +418,8 @@ class MainActivity : ComponentActivity() {
         MainScope().launch {
 //            val testToken = tokenService.fetchToken(token)
 //            val testToken = "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhbGlhcyI6IjM1dzVoIiwidXNlcl9pZCI6ImY2ZDYxMmIzLWZhYzctNDViMC04MGU2LTFiMTZlY2I3MTI1NCIsImhvc3QiOnRydWUsImV4cGlyZXNfaW4iOjYwfQ.hxqQfACEKTXeuNgGCsXlSUUqToQcIBZ5J2ACD267AyM"
-            val testToken = "SFMyNTY.NTEyMmE5ZTMtMzFhZC00MTZkLWE3OTgtN2U2OGMwMDE4NDU0.d3oQzFzUXuWWxR6hTNZWLSPiv5rt2w2z3Vod1ZwnLBA"
+//            val testToken = "SFMyNTY.NTEyMmE5ZTMtMzFhZC00MTZkLWE3OTgtN2U2OGMwMDE4NDU0.d3oQzFzUXuWWxR6hTNZWLSPiv5rt2w2z3Vod1ZwnLBA"
+            val testToken = "SFMyNTY.YWQ0Y2U4Y2QtYmZiNS00ZTJlLWE0NDItZDVjMDdiZmMyN2M0.m3FDDE0UqoqrsQz9zqwx0tAJkIQyEEApzkvF_zcl7ws"
             if (testToken != null && testAlias.isNotEmpty()) {
                 val remoteUser = mockRemoteUsers[userIndex % mockRemoteUsers.size]
                 userIndex++ // Tăng index lên cho lần bấm sau

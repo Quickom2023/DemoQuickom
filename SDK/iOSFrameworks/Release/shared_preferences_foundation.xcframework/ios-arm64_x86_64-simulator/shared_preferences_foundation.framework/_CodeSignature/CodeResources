@@ -6,7 +6,7 @@
 	<dict>
 		<key>Headers/shared_preferences_foundation-Swift.h</key>
 		<data>
-		00d21pyjjD3McObImkHShRAIaJ0=
+		S5eJQbe/Z8eRXYk2IWtAg3JQzNY=
 		</data>
 		<key>Headers/shared_preferences_foundation-umbrella.h</key>
 		<data>
@@ -14,7 +14,7 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		3R6PmrfUUkBL7u2sJ3EzxJdlBf4=
+		cOfthlafKbI6e5qJ1vii33LxRAM=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -22,11 +22,11 @@
 		</data>
 		<key>Modules/shared_preferences_foundation.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo</key>
 		<data>
-		1Ndiqe1MXGwdG+jj0WP2zrs5yrA=
+		GRNuIQQ0Fj16gLdGh4Ng2WeAsjI=
 		</data>
 		<key>Modules/shared_preferences_foundation.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo</key>
 		<data>
-		RExh+9kskheqbZ6TNLrJ56TrA5M=
+		WkyL9odfkO5jcjEadT8Gf5akfNc=
 		</data>
 		<key>Modules/shared_preferences_foundation.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
@@ -34,19 +34,19 @@
 		</data>
 		<key>Modules/shared_preferences_foundation.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		hX1j571iaGFFz0m+zYQA6pciAsg=
+		YwtqYKY4Mu1V7iLSPezqYkt0PiU=
 		</data>
 		<key>Modules/shared_preferences_foundation.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		xRGkXZo9An/duKplBA1W/jA1Vdw=
+		S/GW+nUOvhcKHsq0ARrEWiMPev4=
 		</data>
 		<key>Modules/shared_preferences_foundation.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		hX1j571iaGFFz0m+zYQA6pciAsg=
+		YwtqYKY4Mu1V7iLSPezqYkt0PiU=
 		</data>
 		<key>Modules/shared_preferences_foundation.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		JtwOSAzyxT7wj7Fp0YnLsI5GKE8=
+		JtPPdvfRwWjE9pPVBF3w3X0RC4U=
 		</data>
 		<key>Modules/shared_preferences_foundation.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
@@ -54,23 +54,23 @@
 		</data>
 		<key>Modules/shared_preferences_foundation.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		ig785oUCT34KLhE3+0FT43aTlys=
+		lAjjoMJJQGpifu53h43sq5nL+nc=
 		</data>
 		<key>Modules/shared_preferences_foundation.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		/vEVif+9GczJ68Rg3KnOZd2tp0s=
+		MPyDKPzXPrV1xnOPxMNFlBGcviI=
 		</data>
 		<key>Modules/shared_preferences_foundation.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		ig785oUCT34KLhE3+0FT43aTlys=
+		lAjjoMJJQGpifu53h43sq5nL+nc=
 		</data>
 		<key>Modules/shared_preferences_foundation.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		UBI33SQyhoxVA0GEDj3ar+3s9kA=
+		BhABaLVHwJxuX3sFqA3nicg5LzA=
 		</data>
 		<key>shared_preferences_foundation_privacy.bundle/Info.plist</key>
 		<data>
-		bYR6l3IEqXJH8q2VFLXN1zvIuMc=
+		cuUHdxYrhCWT21iCdz0tUfaCMC0=
 		</data>
 		<key>shared_preferences_foundation_privacy.bundle/PrivacyInfo.xcprivacy</key>
 		<data>
@@ -83,7 +83,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			7iX5oW812v0hQJL424/MKwMcyO8iRpDY0GRJxQshkz0=
+			FjWD6KWoQ/klwlk5zvIFLgyPyFr/YZpFE0PoDB7t5Lg=
 			</data>
 		</dict>
 		<key>Headers/shared_preferences_foundation-umbrella.h</key>
@@ -104,14 +104,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			V69Ja5IVYuLGsFT+PBy1vMtltrQHXfOaBJcZ5avwaMk=
+			AhDRWiJjldNGfHt39ZOjOPWIXmuc7p4sAMcXqD9wB2E=
 			</data>
 		</dict>
 		<key>Modules/shared_preferences_foundation.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			MQy8cAOHTuDeXSy/lhhRfCO+yyMYwzcUU1GA7jwWTM0=
+			6dBlWzMthFgG2/EqSr7CO7a17LcummO2nXWzzuU+yxg=
 			</data>
 		</dict>
 		<key>Modules/shared_preferences_foundation.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
@@ -125,28 +125,28 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			OfXu59ufsXLWpiRhhj8V1mVEDa2/mRkvqySDO9ly340=
+			D/wimUA2CqNOZZrV/exY6Mms58Fp+LGgGTBFMA7yQbs=
 			</data>
 		</dict>
 		<key>Modules/shared_preferences_foundation.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			cpqLRCqNgKgE1YnCBuw3wookTAtVWV/19/4XunQINps=
+			RTHC1ma54xCilETYHJfMviEPvFUQv6UDtHCSADLs4kc=
 			</data>
 		</dict>
 		<key>Modules/shared_preferences_foundation.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			OfXu59ufsXLWpiRhhj8V1mVEDa2/mRkvqySDO9ly340=
+			D/wimUA2CqNOZZrV/exY6Mms58Fp+LGgGTBFMA7yQbs=
 			</data>
 		</dict>
 		<key>Modules/shared_preferences_foundation.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			RzunBJxLTUhoLOnMwZFiudeS1kIBAnUnin96HpL3FSs=
+			5BV/Hz52LWYtG/sMOhKdz2WcDsfSbG3oZLz/KjMH1qU=
 			</data>
 		</dict>
 		<key>Modules/shared_preferences_foundation.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
@@ -160,35 +160,35 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			kqr8hbcJW3Hlz6FcMKy6JcfaGW8h3UgVmMp6SBhh79o=
+			DIXI/iBHl2R0SpvKy9HcGm2cjd78xMOxMQyh0/NpLqI=
 			</data>
 		</dict>
 		<key>Modules/shared_preferences_foundation.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			SEDW1O2JZoUsz6D2xbZfIMpn8J7GDjPRC/EjJaGMchc=
+			xPez0pHNtAXT+4oafxCJg4wjRczA3HrdQFjAdOFTWRg=
 			</data>
 		</dict>
 		<key>Modules/shared_preferences_foundation.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			kqr8hbcJW3Hlz6FcMKy6JcfaGW8h3UgVmMp6SBhh79o=
+			DIXI/iBHl2R0SpvKy9HcGm2cjd78xMOxMQyh0/NpLqI=
 			</data>
 		</dict>
 		<key>Modules/shared_preferences_foundation.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			DuRbk/GizduUJ6oNmyXCpO4iKzv3PLA29dssPsWV7n4=
+			9oqTmhN0DaPKOXNZ3vD6uJO+v0dfE3VIpOrTLDSx4XQ=
 			</data>
 		</dict>
 		<key>shared_preferences_foundation_privacy.bundle/Info.plist</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			DBvWfN2NeMzlrTg+QnkwkBKESTUbr0I0FvZQtUiMVIE=
+			KohNZNignM3lIEeOvaS2xiVCBjjwtD69tulhA+/M3R8=
 			</data>
 		</dict>
 		<key>shared_preferences_foundation_privacy.bundle/PrivacyInfo.xcprivacy</key>

@@ -139,12 +139,6 @@
       <scope>compile</scope>
     </dependency>
     <dependency>
-      <groupId>com.tekartik.sqflite</groupId>
-      <artifactId>sqflite_android_debug</artifactId>
-      <version>1.0</version>
-      <scope>compile</scope>
-    </dependency>
-    <dependency>
       <groupId>io.flutter.plugins.videoplayer</groupId>
       <artifactId>video_player_android_debug</artifactId>
       <version>1.0</version>

@@ -6,7 +6,7 @@
 	<dict>
 		<key>Headers/livekit_client-Swift.h</key>
 		<data>
-		RmIkaFE6Gd5YifhT6UNxlKDvutA=
+		wgaKzX4bG1HXl2yW5Qm8isYUiIA=
 		</data>
 		<key>Headers/livekit_client-umbrella.h</key>
 		<data>
@@ -14,55 +14,55 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		iO8QbAvhIVwFWePQlCNN+DEh+0k=
+		6HitryoE+Rw27D9XHT0cPN+CWJk=
 		</data>
 		<key>Modules/livekit_client.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo</key>
 		<data>
-		smIzbM1i6ZxtI4Gj1ieVwwSEhQg=
+		fSNnUO+jhTEc2bYbsDmzpjie84E=
 		</data>
 		<key>Modules/livekit_client.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo</key>
 		<data>
-		RTLDDPWDklfVW/QJOu7IEbFKmJI=
+		9rzPvOIgtCKlWEKmZy7J5D5LvyI=
 		</data>
 		<key>Modules/livekit_client.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		qEIpchRAdJIFgcR5Pst4OqeLfzc=
+		62AEwd8qbwowTPZ6VqxvZaqGjEI=
 		</data>
 		<key>Modules/livekit_client.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		hov+UvZV432zSKB0pZPH8Zq5u64=
+		x+5QORwxk+dpnwMuRmHv1lO7zL4=
 		</data>
 		<key>Modules/livekit_client.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		lthG8G3XQo2ZGl4t0qWl9c583hA=
+		evtX088Yf9wKKe+emC06qmZWko4=
 		</data>
 		<key>Modules/livekit_client.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		hov+UvZV432zSKB0pZPH8Zq5u64=
+		x+5QORwxk+dpnwMuRmHv1lO7zL4=
 		</data>
 		<key>Modules/livekit_client.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		bI/OLzhdocecrwwAeCYPqZ4joZo=
+		3LOdEL8cFFVw0bVH8VriHH4BdOQ=
 		</data>
 		<key>Modules/livekit_client.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		qEIpchRAdJIFgcR5Pst4OqeLfzc=
+		62AEwd8qbwowTPZ6VqxvZaqGjEI=
 		</data>
 		<key>Modules/livekit_client.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		W7phJzLnR564Qlo9mf9Q5tba3HU=
+		+Jezx8QRAo1BWnHBYj5+ZKsLSco=
 		</data>
 		<key>Modules/livekit_client.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		8bxDmu5bTmie0BzJ7SYO2pEzXyY=
+		lhEf0wIXQoMWE8gUxEYIMRgmTEM=
 		</data>
 		<key>Modules/livekit_client.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		W7phJzLnR564Qlo9mf9Q5tba3HU=
+		+Jezx8QRAo1BWnHBYj5+ZKsLSco=
 		</data>
 		<key>Modules/livekit_client.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		Tazg85NPVI15qhnmt0Q1gHkHXnc=
+		+aWDzXd6X+NIpCtdOTJzlo3NokQ=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -75,7 +75,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			vIt3fDqnxseyRf4wXvEhTevUJwUPrM+tqLXtVJ86Pyc=
+			OpI34UkVFGy+nCPC34dcEO/8o/OeU30ZiBQzEq8mABE=
 			</data>
 		</dict>
 		<key>Headers/livekit_client-umbrella.h</key>
@@ -89,84 +89,84 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			uHWJ8jxZsOgWzXagluvCUtBmMWYxBPvNOpacxbYy/VM=
+			Mc+h1v9Kw7QKXwHx+zgdeJlyAYUoBhKbYgJzhdQQPRk=
 			</data>
 		</dict>
 		<key>Modules/livekit_client.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			SppfVZ8ORuDA9ihaK9c9pC5ORJeIKpxW1XwiuZeOynY=
+			cqR+oXKB8XZssSSAr2G3HYjxUwr1NdX1/i06lhOj+rU=
 			</data>
 		</dict>
 		<key>Modules/livekit_client.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			4wOQIR5iPTGWU9rGLmOdHoLuUM7BA0SLcTd3D/Zy2UM=
+			bFk28Q0mmmNUhTmQYlqYzEk6nHdAq1578zSZpKOCau8=
 			</data>
 		</dict>
 		<key>Modules/livekit_client.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			RAJf8lZfpN1IHQ3S9dPBtoT3Z5W8cjz+cJ2eka9heqA=
+			Kew3vClk1peZlFmhaNTACXtgOBYo+hBYQMUm1nGzT44=
 			</data>
 		</dict>
 		<key>Modules/livekit_client.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			elTT8/6mFKE88aILD4ps+R7PWQAQ84BNFrb5wToIapg=
+			z5STvBV6mPdg06VhRqgzZXK7LOx37LHhsYlCBnzlJdI=
 			</data>
 		</dict>
 		<key>Modules/livekit_client.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			RAJf8lZfpN1IHQ3S9dPBtoT3Z5W8cjz+cJ2eka9heqA=
+			Kew3vClk1peZlFmhaNTACXtgOBYo+hBYQMUm1nGzT44=
 			</data>
 		</dict>
 		<key>Modules/livekit_client.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			W8lJcdAjD1OY7yvcP0888qmoRwjlEg1Tg34ypFKNaoY=
+			WxuM5EUCCXZ5As3m9xcLzd+es0O4+CIZevPFKa0vqHQ=
 			</data>
 		</dict>
 		<key>Modules/livekit_client.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			4wOQIR5iPTGWU9rGLmOdHoLuUM7BA0SLcTd3D/Zy2UM=
+			bFk28Q0mmmNUhTmQYlqYzEk6nHdAq1578zSZpKOCau8=
 			</data>
 		</dict>
 		<key>Modules/livekit_client.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			vmZ3iHLGqNY3cpOJd/+Q88kjSgRlE/W7YRMHPVpYvHc=
+			3xqfYEQMrbynYjyxTN+DIW3/wEGKLciFz16RfbgwFxw=
 			</data>
 		</dict>
 		<key>Modules/livekit_client.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			3BoPzlqwRqdLSTFz0U0pWWNuzJ+WLDWRZ9CUffgBgPo=
+			QEuiv84t4SzDm2TIdR/S3Yiv0wjAYNgtU4trUUMAFUQ=
 			</data>
 		</dict>
 		<key>Modules/livekit_client.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			vmZ3iHLGqNY3cpOJd/+Q88kjSgRlE/W7YRMHPVpYvHc=
+			3xqfYEQMrbynYjyxTN+DIW3/wEGKLciFz16RfbgwFxw=
 			</data>
 		</dict>
 		<key>Modules/livekit_client.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			VRZd2qHXmeBa1KJUMInQ9lSOsejVOdZz4BrhUEuSmR4=
+			jydm6R/Foupo2WRKlFIXBDb+K0cLLkmSNimkvet7bs0=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

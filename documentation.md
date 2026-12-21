@@ -175,6 +175,7 @@ Used when a user wants to start and manage a room. This requires a `token` for a
 * `groupName`: Name of group to call.
 * `groupMember`: List of member (with name and avatar) to call.
 * `support2K`: set true to support 2K video
+* `reconnectTimeout`: maximum time (in seconds, integer) the SDK waits to reconnect after the network is lost, optional. Default `30`, allowed range `10`–`120` (values outside the range are clamped). If the connection is not restored within this time, the conference ends and `onEndConference` is sent with reason `NETWORK`.
 * `contactId`: set contactId in your system
 * `contactList`: input contactList in your system, this is optional
 
@@ -197,6 +198,7 @@ Used for participants entering an existing room. No token is required.
 * `groupName`: Name of group to call.
 * `groupMember`: List of member (with name and avatar) to call.
 * `support2K`: set true to support 2K video
+* `reconnectTimeout`: maximum time (in seconds, integer) the SDK waits to reconnect after the network is lost, optional. Default `30`, allowed range `10`–`120` (values outside the range are clamped). If the connection is not restored within this time, the conference ends and `onEndConference` is sent with reason `NETWORK`.
 * `contactId`: set contactId in your system, this is optional
 * `contactList`: input contactList in your system, this is optional
 
@@ -290,7 +292,8 @@ fun onHostButtonClicked(alias: String, name: String, token: String, avatar: Stri
                 "remoteName" to "Hoàng Hà",
                 "remoteAvatar" to "https://i.pravatar.cc/400?img=14",
                 "videoOnStarted" to true,
-                "support2K" to true
+                "support2K" to true,
+                "reconnectTimeout" to 30
             )
         )
     }
@@ -331,7 +334,8 @@ fun startConferenceInBackground(alias: String, name: String, token: String, avat
                 "remoteName" to remoteName,
                 "remoteAvatar" to remoteAvatar,
                 "videoOnStarted" to true,
-                "support2K" to true
+                "support2K" to true,
+                "reconnectTimeout" to 30
             )
         )
     }
@@ -520,6 +524,8 @@ methodChannel.setMethodCallHandler { call, result ->
         }
         
         "onEndConference" -> {
+            // reason: "HOST_END" (host ended), "KICKED" (removed by host),
+            // "NETWORK" (not reconnected within reconnectTimeout)
             val reason = call.argument<String>("reason") ?: ""
             Log.d("ConferenceScreen", "onEndConference with reason = $reason")
             finishActivityFromFlutter()
@@ -588,6 +594,16 @@ methodChannel.setMethodCallHandler { call, result ->
         "onAddParticipant" -> {
             val friendId = call.argument<Map<String, Any>>("friend")
             Log.d("ConferenceScreen", "onAddParticipant friendId = $friendId")
+            result.success(null)
+        }
+
+        "onError" -> {
+            // See section 6. Error Codes
+            val code = call.argument<Int>("code") ?: 0
+            val name = call.argument<String>("name") ?: ""
+            val message = call.argument<String>("message") ?: ""   // Vietnamese, can be shown to user
+            val detail = call.argument<String>("detail")           // technical info (HTTP status, exception type)
+            Log.e("ConferenceScreen", "onError code = $code, name = $name, detail = $detail")
             result.success(null)
         }
         
@@ -704,6 +720,7 @@ private func onHostButtonClicked(alias: String, name: String, token: String) {
                     "remoteName": remoteName,
                     "remoteAvatar": remoteAvatar,
                     "videoOnStarted": true,
+                    "reconnectTimeout": 30,
                     "theme": "light"
                 ]
                 
@@ -893,6 +910,8 @@ channel.setMethodCallHandler { [weak self] (call: FlutterMethodCall, result: @es
         result(nil)
     case "onEndConference":
         let args = call.arguments as? [String: Any]
+        // reason: "HOST_END" (host ended), "KICKED" (removed by host),
+        // "NETWORK" (not reconnected within reconnectTimeout)
         let reason = args?["reason"] as? String ?? ""
         print("[DemoApp] onEndConference with reason = \(reason)")
         self?.finishActivityFromFlutter()
@@ -926,9 +945,62 @@ channel.setMethodCallHandler { [weak self] (call: FlutterMethodCall, result: @es
         let friendId = (call.arguments as? [String: Any])?["friend"] as? String
         print("[DemoApp] onAddParticipant friendId = \(friendId ?? "")")
         result(nil)
+    case "onError":
+        // See section 6. Error Codes
+        let args = call.arguments as? [String: Any]
+        let code = args?["code"] as? Int ?? 0
+        let name = args?["name"] as? String ?? ""
+        let message = args?["message"] as? String ?? ""   // Vietnamese, can be shown to user
+        let detail = args?["detail"] as? String           // technical info (HTTP status, exception type)
+        print("[DemoApp] onError code = \(code), name = \(name), message = \(message), detail = \(detail ?? "")")
+        result(nil)
     default:
         result(FlutterMethodNotImplemented)
     }
 }
 
 ```
+
+---
+
+## 6. Error Codes
+
+### A. onError event
+
+The SDK reports errors to the host app through the `onError` event on channel `quickom/conference`.
+
+**Arguments:**
+
+* `code` (Int): error code. The first digit is the group: `1` configuration, `2` authentication/token, `3` permission & device, `4` network & media connection (WSS/ICE), `5` server, `6` file upload, `7` in-call role.
+* `name` (String): constant name of the error.
+* `message` (String): Vietnamese message that can be shown to the end user.
+* `detail` (String, nullable): technical information (HTTP status, exception type). Never contains token or personal data.
+
+Codes and names are a public contract: new codes may be added, existing codes never change meaning.
+
+| Code | Name | Cause | `message` | Suggested handling |
+|------|------|-------|-----------|--------------------|
+| 1001 | `INVALID_ARGUMENT` | Missing `alias`, `conferenceDomain` or `storageDomain` in `startConference` / `openConference` | Thiếu hoặc sai tham số cấu hình cuộc gọi | Check the arguments; configure domains for the environment |
+| 2001 | `AUTH_FAILED` | Authorization service returned HTTP 401/403: token invalid, expired or not allowed to join the room | Phiên đăng nhập không hợp lệ hoặc đã hết hạn | Get a new token from the account system and call again |
+| 3001 | `PERMISSION_MICROPHONE_DENIED` | `RECORD_AUDIO` not granted when joining; the call continues without outgoing audio | Chưa được cấp quyền sử dụng micro | Request the permission, then call `setMicrophoneStatus(true)` |
+| 3002 | `PERMISSION_CAMERA_DENIED` | `CAMERA` not granted when joining a video call; the call continues without outgoing video | Chưa được cấp quyền sử dụng camera | Request the permission, then call `setCameraStatus(true)` |
+| 3003 | `DEVICE_UNAVAILABLE` | Permission granted but the microphone/camera cannot be opened (no device, used by another app, driver error). `detail` says `microphone` or `camera` | Không mở được camera hoặc micro trên thiết bị | Check the device (USB/Bluetooth), close apps using it, try again |
+| 4001 | `NETWORK_UNAVAILABLE` | Cannot reach the authorization service: no network, DNS failure, timeout | Không kết nối được tới máy chủ. Vui lòng kiểm tra mạng | Check the device network and call again |
+| 4002 | `MEDIA_CONNECT_FAILED` | Authorized, but cannot connect to the signaling/media server (WSS, ICE) | Không thiết lập được kết nối cuộc gọi | Call `nativeEndConference` and retry; if it repeats, check firewall and UDP/TCP ports of the media infrastructure |
+| 5001 | `SERVER_REQUEST_REJECTED` | Authorization service returned HTTP 4xx other than 401/403 (bad request, room not found…) | Máy chủ từ chối yêu cầu | Check the room alias and arguments; keep `detail` for support |
+| 5002 | `SERVER_ERROR` | Authorization service returned HTTP 5xx or an invalid response | Máy chủ đang gặp sự cố. Vui lòng thử lại sau | Retry later; report to the infrastructure operator if it persists |
+| 6001 | `UPLOAD_FAILED` | Uploading a chat image to the storage service failed (network, HTTP error, no download link) | Gửi ảnh không thành công | Let the user resend the image; check `storageDomain` |
+| 7001 | `ROLE_NOT_ALLOWED` | `blockContactCamera` / `unblockContactCamera` / `blockContactMicrophone` / `unblockContactMicrophone` called when the user is not the host | Chỉ chủ phòng được thực hiện thao tác này | Hide participant management for non-host users |
+| 7002 | `PARTICIPANT_NOT_FOUND` | `contactId` is not a participant of the current call | Không tìm thấy thành viên trong cuộc gọi | Refresh the participant list from `onUpdateParticipant` and retry |
+
+### B. End reasons (onEndConference)
+
+Call end reasons are not sent through `onError`; they come in the `reason` argument of `onEndConference`. The event also carries `duration` (Long, milliseconds): call duration captured when the call ends, counted from the first time the other side connected, `0` if the other side never connected.
+
+| `reason` | Cause | Suggested handling |
+|----------|-------|--------------------|
+| `null` | The user ended/left the call on the call screen, or the host app called `nativeEndConference` | Close the call screen, save call history |
+| `HOST_END` | The host ended the call for everyone | Inform the user |
+| `KICKED` | The host removed this participant from the call | Inform the user |
+| `NETWORK` | Not reconnected within `reconnectTimeout` (default 30 seconds), or the media client ran out of reconnect attempts | Check the network; call again |
+| Other string | Other disconnect reason from the media client (`DisconnectReason` name, e.g. `DisconnectReason.joinFailure`) | Collect device logs and send them to the vendor |

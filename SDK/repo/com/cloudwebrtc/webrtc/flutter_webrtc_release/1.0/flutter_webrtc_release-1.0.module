@@ -35,11 +35,11 @@
         {
           "name": "flutter_webrtc_release-1.0.aar",
           "url": "flutter_webrtc_release-1.0.aar",
-          "size": 219278,
-          "sha512": "e373a53fff597dd58654c6e769e1828167ab04197363744a1b528f7add16f556d25765d071387d49d560585b3ecac38266ab1a2649efae681558c0e49ea66b2c",
-          "sha256": "72a0fabd0ae355058a9629704f58f40f217951bf5a864e6a93e574caf82a8d38",
-          "sha1": "d69a583e2303dbe26e890ff9b64066e1652cdf68",
-          "md5": "e6153da777dce4ef90d28c12be86844d"
+          "size": 224022,
+          "sha512": "2c63cee75cc243ca11f960cff18a7aa483c5153f3f4f56eafeb3b8218986c4232cd0b00cb3374165d9fd81f71fbce0b5ab12cffdaf26915e3a87e111128fac59",
+          "sha256": "b3db69c4be6d174712744a7028d77413a4a68ccfd609a893dade25d178c62d16",
+          "sha1": "3900921b5e2d3c02f0fef889bb4046e228d7b6e7",
+          "md5": "8ee2a7911acb286d63c85213e08b0a73"
         }
       ]
     },
@@ -92,11 +92,11 @@
         {
           "name": "flutter_webrtc_release-1.0.aar",
           "url": "flutter_webrtc_release-1.0.aar",
-          "size": 219278,
-          "sha512": "e373a53fff597dd58654c6e769e1828167ab04197363744a1b528f7add16f556d25765d071387d49d560585b3ecac38266ab1a2649efae681558c0e49ea66b2c",
-          "sha256": "72a0fabd0ae355058a9629704f58f40f217951bf5a864e6a93e574caf82a8d38",
-          "sha1": "d69a583e2303dbe26e890ff9b64066e1652cdf68",
-          "md5": "e6153da777dce4ef90d28c12be86844d"
+          "size": 224022,
+          "sha512": "2c63cee75cc243ca11f960cff18a7aa483c5153f3f4f56eafeb3b8218986c4232cd0b00cb3374165d9fd81f71fbce0b5ab12cffdaf26915e3a87e111128fac59",
+          "sha256": "b3db69c4be6d174712744a7028d77413a4a68ccfd609a893dade25d178c62d16",
+          "sha1": "3900921b5e2d3c02f0fef889bb4046e228d7b6e7",
+          "md5": "8ee2a7911acb286d63c85213e08b0a73"
         }
       ]
     },
@@ -112,11 +112,11 @@
         {
           "name": "flutter_webrtc_release-1.0-sources.jar",
           "url": "flutter_webrtc_release-1.0-sources.jar",
-          "size": 103800,
-          "sha512": "98f796111732d55ca6510e904d1e9463d42cdee92de373c32523f45644fa1f7348f9427a7a7371ddbe042d9074115fdd41f2e42ad436dc266a0c85f7df849443",
-          "sha256": "bbb32dcafac6ada22a91ebe0c5ce9570d72b9f80cba795c52725d787df141ebd",
-          "sha1": "e3be2319a98f171625986776a6175967f4638cf9",
-          "md5": "134a3f6bb1bee54960667acad421d70e"
+          "size": 106731,
+          "sha512": "7ddd9ebd1fdd48696a2301ee42473c00113259d2dfb0f06e383724c01096512c2a8f3ae8027ca21a91ff6c7de2ed58dc1235818f94108077381eb1d044a5b3f5",
+          "sha256": "35a17b94000e18ea11fb5435173dee6ed636a049769915be416900f0f925b720",
+          "sha1": "fbd45e4c12ac8cbf024107be7d7b501cdc04bf4d",
+          "md5": "8e2d67877a7da6de1304b4846d9fd90a"
         }
       ]
     },
@@ -132,11 +132,11 @@
         {
           "name": "flutter_webrtc_release-1.0-javadoc.jar",
           "url": "flutter_webrtc_release-1.0-javadoc.jar",
-          "size": 509609,
-          "sha512": "32e06c0185e5c0ab98e9ae9eb6ce50f6af44452abfc3a264af833d0be74597d7d225f3675d826481d2b5d63a9aedf9f4c474cbef3a99ed7a7fb45af833102e4a",
-          "sha256": "76483903c4d89477cfd5006ac8a24dfd2fe61b9e3c899947bd7d23e163a73162",
-          "sha1": "32087da4aabc290098514760f331e4e7d439fac7",
-          "md5": "3d721953de341013d7d306758d373a92"
+          "size": 514380,
+          "sha512": "0e7911cee8dfd71ceb83be442f32b89383b805808bee774d600299bd8c9e5e8e5bc0c9053dc5ce15fc799df7c7379334ee6fa07d0adc82cac891041559689f20",
+          "sha256": "925a29fbc67041f265c5e53cded1221996c3db002120abe15e182baac4c09c91",
+          "sha1": "85b61dab9cb29c5e74cc2d674a14824a9e4c3e2a",
+          "md5": "892e585a916013f37c0c71c991014442"
         }
       ]
     }

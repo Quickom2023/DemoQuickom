@@ -10,7 +10,7 @@
 		</data>
 		<key>Headers/keep_screen_on-Swift.h</key>
 		<data>
-		sTzjMutY9JVpFLttKHF8kGRXkK4=
+		EH2UCuCtcZowh2TZjWCTotJ8yfo=
 		</data>
 		<key>Headers/keep_screen_on-umbrella.h</key>
 		<data>
@@ -18,15 +18,15 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		GRKvjNF8u5UJiGHlI1z9Aoc/qZY=
+		51zRRxL7p0c9vo4log0oGGZY+LU=
 		</data>
 		<key>Modules/keep_screen_on.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo</key>
 		<data>
-		lxwXp/aERJ1SV3XS3Gw3hsg3VbY=
+		IrDjU4Fpx9X+A4qCLtjMhvgAxr8=
 		</data>
 		<key>Modules/keep_screen_on.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo</key>
 		<data>
-		/WgWcDmmUDqz+Gp8tUbRoCtBTcE=
+		1rlgBRbLt6IR6JJO8KGL6Si5Vjg=
 		</data>
 		<key>Modules/keep_screen_on.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
@@ -34,19 +34,19 @@
 		</data>
 		<key>Modules/keep_screen_on.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		ai2sf9eyhsMab51IU9mW0XufMNM=
+		54XQafRm8H/d/+FW+tLLG8rkP5Y=
 		</data>
 		<key>Modules/keep_screen_on.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		fjidQ40ZflzZ2TvUWDv0rNoawYg=
+		XazSXysoEAG8GMtvHslWpSjk72s=
 		</data>
 		<key>Modules/keep_screen_on.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		ai2sf9eyhsMab51IU9mW0XufMNM=
+		54XQafRm8H/d/+FW+tLLG8rkP5Y=
 		</data>
 		<key>Modules/keep_screen_on.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		4gX4zRLocYlT18MbSX5aqwVnnZw=
+		wgnEIPqAgWfAFIPJmEBHtXgQ9Vw=
 		</data>
 		<key>Modules/keep_screen_on.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
@@ -54,19 +54,19 @@
 		</data>
 		<key>Modules/keep_screen_on.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		z2mGXz0rBb9Q2E27AY2gnpZDvkc=
+		e7eIK5Xb/MC8yKuBBi75pNgt++Y=
 		</data>
 		<key>Modules/keep_screen_on.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		f2Iex5KiSj49GFaM9jgvWb1n5jc=
+		Lda2AsRp9VlDfpDg73fiB9i5bnE=
 		</data>
 		<key>Modules/keep_screen_on.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		z2mGXz0rBb9Q2E27AY2gnpZDvkc=
+		e7eIK5Xb/MC8yKuBBi75pNgt++Y=
 		</data>
 		<key>Modules/keep_screen_on.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		luYu+XFk2QfSglTkbfyMILPEtWo=
+		eiCQ/C6kD2UT3onRgeGVrFoSHy4=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -86,7 +86,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			CJO3HxSd+e70Opw6Gm4ta7U1gtJc+mB9vhejApd+jmo=
+			txCuoikgdWpvC9A6GAeGqKrRLIinOln8RKQQejUEW0s=
 			</data>
 		</dict>
 		<key>Headers/keep_screen_on-umbrella.h</key>
@@ -100,14 +100,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			uXK+59y1Wu45zlfDf3RP4e1kfd6fhl1CptUsIrJbmSs=
+			GIhgmtDkjyMS6+y9jHqKUO0ZciFKNJtO2fv+i+dJJgU=
 			</data>
 		</dict>
 		<key>Modules/keep_screen_on.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			8YoSU9t3XPcoW54gCSanm4J2zgeaR2pb+yiqEuhkHAI=
+			OOd7IDqbbeAw4MoMfSjm+b5o5a+1NOJqKflh9LVVXLs=
 			</data>
 		</dict>
 		<key>Modules/keep_screen_on.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
@@ -121,28 +121,28 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			qkjWtAhQkGYohQ39WekH/lfxKSP8AGDLeIlNY/qMC98=
+			yIXSGBCfG2G5kkzSB7GqFx3az4EsRenaWos93nX6/NY=
 			</data>
 		</dict>
 		<key>Modules/keep_screen_on.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Bnnr1Ondrm3Kj9tygSpF2e5rOsLM/KvaB6r2Tzb1Nbo=
+			l6onTCJDRUS7UXtPaMiLAfaZ3GyuxJtzcEw722IbQbE=
 			</data>
 		</dict>
 		<key>Modules/keep_screen_on.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			qkjWtAhQkGYohQ39WekH/lfxKSP8AGDLeIlNY/qMC98=
+			yIXSGBCfG2G5kkzSB7GqFx3az4EsRenaWos93nX6/NY=
 			</data>
 		</dict>
 		<key>Modules/keep_screen_on.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			L/lXemuyXeMGQTITBYaOGWd3N18dStDYQbtdmP2ZH8M=
+			x4/up+V9LItQVUE31ZAxuVrGzj34uXndcCcv7nSw6t8=
 			</data>
 		</dict>
 		<key>Modules/keep_screen_on.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
@@ -156,28 +156,28 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			psVBgSR+sLhtT18Vri98e2anG0WQzf0MR0MYb7xQDQY=
+			VEnn+uSbot8M7FxYTbTuVP//tokI0AjfTVs/4/mrA5g=
 			</data>
 		</dict>
 		<key>Modules/keep_screen_on.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			7O9qsy2R4UtqfHkyKVAr6IgpHSJmOWqFfSad17zdJHw=
+			BFmaq7tMzMdViIF2a9hdAfsUI7JZn6p+brlh+ligGPs=
 			</data>
 		</dict>
 		<key>Modules/keep_screen_on.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			psVBgSR+sLhtT18Vri98e2anG0WQzf0MR0MYb7xQDQY=
+			VEnn+uSbot8M7FxYTbTuVP//tokI0AjfTVs/4/mrA5g=
 			</data>
 		</dict>
 		<key>Modules/keep_screen_on.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			tviaZ4UahXQhY3BJfEPwH/ORf/NkqcR/1ecFkvayDtM=
+			/P3ud0va2QbfhAnSle7sbbF7wh+/t0rAolZNoubIuG4=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

@@ -6,7 +6,7 @@
 	<dict>
 		<key>Headers/image_gallery_saver_plus-Swift.h</key>
 		<data>
-		bMq8lm7PhiKTwW93x2ekBElN39I=
+		TwJ76Jen7C/dC2JDbabPnMAG1R8=
 		</data>
 		<key>Headers/image_gallery_saver_plus-umbrella.h</key>
 		<data>
@@ -14,15 +14,15 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		GXWieAN3jitUBobQtr1QIRCHWjg=
+		7gYtRKPRieyb5NymBPfXoaiNXzk=
 		</data>
 		<key>Modules/image_gallery_saver_plus.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo</key>
 		<data>
-		SYaU94p1hDWXdweQq1FmBCeqbGo=
+		8neQOXUZZLTbkCE37DlDE9L+9Kg=
 		</data>
 		<key>Modules/image_gallery_saver_plus.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo</key>
 		<data>
-		w6DA3uezsFnf9GqAYt1q+g9bOeU=
+		DgaEMwJ0B5BWBQVQonRRsr+wfWc=
 		</data>
 		<key>Modules/image_gallery_saver_plus.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
@@ -30,19 +30,19 @@
 		</data>
 		<key>Modules/image_gallery_saver_plus.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		x0zAp7ZxL29Irg9jga3i82rmdys=
+		1FnmajVOcefpbiEsx6SrcNy8Ayg=
 		</data>
 		<key>Modules/image_gallery_saver_plus.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		GAnjNOw9heUgYGkrYhFImho/aZg=
+		0j06ef2bH5QS0PVP7HIAGHR+9Jg=
 		</data>
 		<key>Modules/image_gallery_saver_plus.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		x0zAp7ZxL29Irg9jga3i82rmdys=
+		1FnmajVOcefpbiEsx6SrcNy8Ayg=
 		</data>
 		<key>Modules/image_gallery_saver_plus.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		WzBVGJyH+JGaONgUOl3tnsQx4Bo=
+		HN46hcetd1dLR3gLN/RHMZZ4bzw=
 		</data>
 		<key>Modules/image_gallery_saver_plus.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
@@ -50,19 +50,19 @@
 		</data>
 		<key>Modules/image_gallery_saver_plus.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		FsDB+egr+IqK5piesZ8RuEPP8DQ=
+		9mMVdXYJO9PIciuwNYLWOrH4Nss=
 		</data>
 		<key>Modules/image_gallery_saver_plus.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		MLwJ1XjdAQ/2xWhAuqZYUJ66Muc=
+		3SO24wWbUZGp4Dek5yHea/oKUAs=
 		</data>
 		<key>Modules/image_gallery_saver_plus.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		FsDB+egr+IqK5piesZ8RuEPP8DQ=
+		9mMVdXYJO9PIciuwNYLWOrH4Nss=
 		</data>
 		<key>Modules/image_gallery_saver_plus.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		0P2ZEBk9jlPdQXULqC1KCJQCv9Y=
+		HZESMuJVaLMZKHDlr2itFdnbUbY=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -75,7 +75,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Ea5nJKyXtvOesfPIycWjYfmhgODrkmVnfcu/mIIQgdQ=
+			saZvClum06A/t4+FWve19srOstVUnBC0CIfTKLebpxw=
 			</data>
 		</dict>
 		<key>Headers/image_gallery_saver_plus-umbrella.h</key>
@@ -89,14 +89,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			wIw68DLhq1DutnY/N7+Z6UsZHGJJRgzXqFalGYBsYe8=
+			nFmQK6MHe+oGO6thVMnTsP8sw3Bw0BHhjBBuxqivPd8=
 			</data>
 		</dict>
 		<key>Modules/image_gallery_saver_plus.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			8c1m03+nphcauXsMMd5mi5TbQ1YXEl20E7e9DEyU3LE=
+			9VGhd4kTljv46C7oq+ykbLAoa061KuaxLHlD3Fcq87E=
 			</data>
 		</dict>
 		<key>Modules/image_gallery_saver_plus.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
@@ -110,28 +110,28 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			w+YfMkbgOVOeykNLZfmCQAupBTxqypOfqKckSWH+lkI=
+			HR9GsetZRRE6hY2ZY8SqDrEDAZFQ2Pp4mTWqGeDdc0A=
 			</data>
 		</dict>
 		<key>Modules/image_gallery_saver_plus.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Wmp0YC6fnuGwL8ljDvct2x7hLKkJKFYYsr1z+vd0XbQ=
+			CWgkjzP74Wladf2HeFTYK2wf8CNbQlhHm5qRrS8zldg=
 			</data>
 		</dict>
 		<key>Modules/image_gallery_saver_plus.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			w+YfMkbgOVOeykNLZfmCQAupBTxqypOfqKckSWH+lkI=
+			HR9GsetZRRE6hY2ZY8SqDrEDAZFQ2Pp4mTWqGeDdc0A=
 			</data>
 		</dict>
 		<key>Modules/image_gallery_saver_plus.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			9U/t1aAYRTKqUsfcXJJnlql9ozIMERJ1JkmwBhkYRVk=
+			uWOXYdoIQ/YJZHMfEEox5T+qngqNFLMZCaJwYKjjn2c=
 			</data>
 		</dict>
 		<key>Modules/image_gallery_saver_plus.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
@@ -145,28 +145,28 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			ORWNbNkeXVLqiMM8s8i2rACWjIFbk+ujMQ4bUpdq/sY=
+			q6rEKyT7MUIc7ZRX5xrhmQb3m42TXpMpUdtDCDglplw=
 			</data>
 		</dict>
 		<key>Modules/image_gallery_saver_plus.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			/aCLPhFoi3GOnz1ngAwTj9oOXqzKB2wQ1AkB5HLZe0w=
+			LnuE5mB2t4r3yzRV4ZUVeUnG7W14+Fin1cfaHYS/pZU=
 			</data>
 		</dict>
 		<key>Modules/image_gallery_saver_plus.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			ORWNbNkeXVLqiMM8s8i2rACWjIFbk+ujMQ4bUpdq/sY=
+			q6rEKyT7MUIc7ZRX5xrhmQb3m42TXpMpUdtDCDglplw=
 			</data>
 		</dict>
 		<key>Modules/image_gallery_saver_plus.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			HTNXoXlDUwe5UHuzrs9+19Vyg8qwVdr7MCj8VzRmlUw=
+			lat+aM6j/ToRn8QkHJ09fb2hbYysYONemtaJdCencmc=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
