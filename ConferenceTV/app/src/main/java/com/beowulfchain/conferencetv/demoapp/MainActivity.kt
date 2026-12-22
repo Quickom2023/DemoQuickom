@@ -27,6 +27,10 @@ import androidx.tv.material3.ExperimentalTvMaterial3Api
 import androidx.tv.material3.Surface
 
 import androidx.compose.material3.Button
+import androidx.compose.material3.Checkbox
+import androidx.compose.material3.CheckboxDefaults
+import androidx.compose.foundation.selection.toggleable
+import androidx.compose.ui.semantics.Role
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -212,6 +216,10 @@ class MainActivity : ComponentActivity() {
         var alias by remember { mutableStateOf("NtSYP") }
         var name by remember { mutableStateOf("Kim Yến") }
         var token by remember { mutableStateOf("0004") }
+        var isVideoCall by remember { mutableStateOf(false) }
+
+        val interactionVideoCall = remember { MutableInteractionSource() }
+        val isVideoCallFocused by interactionVideoCall.collectIsFocusedAsState()
 
         val interactionHost = remember { MutableInteractionSource() }
         val isHostFocused by interactionHost.collectIsFocusedAsState()
@@ -225,7 +233,7 @@ class MainActivity : ComponentActivity() {
 //            if (permissions.values.all { it }) {
 //                onJoinButtonClicked(alias = alias, name = name);
 //            }
-            onJoinButtonClicked(alias = alias, name = name);
+            onJoinButtonClicked(alias = alias, name = name, isVideoCall = isVideoCall);
         }
 
         val hostLauncher = rememberLauncherForActivityResult(
@@ -234,7 +242,7 @@ class MainActivity : ComponentActivity() {
 //            if (permissions.values.all { it }) {
 //                onHostButtonClicked(alias = alias, name = name, token = token);
 //            }
-            onHostButtonClicked(alias = alias, name = name, token = token);
+            onHostButtonClicked(alias = alias, name = name, token = token, isVideoCall = isVideoCall);
         }
 
         val scrollState = rememberScrollState()
@@ -339,13 +347,42 @@ class MainActivity : ComponentActivity() {
                 )
             )
 
+            Spacer(modifier = Modifier.height(16.dp))
+
+            // Video call checkbox: bỏ tick = cuộc gọi thoại (videoOnStarted = false)
+            Row(
+                verticalAlignment = Alignment.CenterVertically,
+                modifier = Modifier
+                    .fillMaxWidth(0.6f)
+                    .then(
+                        if (isVideoCallFocused) Modifier.border(2.dp, Color.Blue, RoundedCornerShape(8.dp))
+                        else Modifier
+                    )
+                    .toggleable(
+                        value = isVideoCall,
+                        onValueChange = { isVideoCall = it },
+                        role = Role.Checkbox,
+                        interactionSource = interactionVideoCall,
+                        indication = null
+                    )
+                    .padding(horizontal = 8.dp, vertical = 4.dp)
+            ) {
+                Checkbox(
+                    checked = isVideoCall,
+                    onCheckedChange = null,
+                    colors = CheckboxDefaults.colors(checkedColor = Color.Blue)
+                )
+                Spacer(modifier = Modifier.width(8.dp))
+                Text("Gọi video")
+            }
+
             Spacer(modifier = Modifier.height(24.dp))
 
             // Buttons Row
             Row(horizontalArrangement = Arrangement.spacedBy(16.dp)) {
                 Button(
                     onClick = {
-                        hostLauncher.launch(arrayOf(Manifest.permission.CAMERA, Manifest.permission.RECORD_AUDIO))
+                        hostLauncher.launch(callPermissions(isVideoCall))
                     },
                     colors = ButtonDefaults.buttonColors(
                         containerColor = Color.Red, // Màu nền nút
@@ -364,7 +401,7 @@ class MainActivity : ComponentActivity() {
                 }
                 Button(
                     onClick = {
-                        joinLauncher.launch(arrayOf(Manifest.permission.CAMERA, Manifest.permission.RECORD_AUDIO))
+                        joinLauncher.launch(callPermissions(isVideoCall))
                     },
                     colors = ButtonDefaults.buttonColors(
                         containerColor = Color.Green, // Màu nền nút
@@ -385,6 +422,11 @@ class MainActivity : ComponentActivity() {
         }
     }
 
+    // Cuộc gọi thoại chỉ cần quyền micro
+    private fun callPermissions(isVideoCall: Boolean): Array<String> =
+        if (isVideoCall) arrayOf(Manifest.permission.CAMERA, Manifest.permission.RECORD_AUDIO)
+        else arrayOf(Manifest.permission.RECORD_AUDIO)
+
     fun startupSDK() {
         val engine = FlutterEngineCache.getInstance().get("quickom_engine_id")
         engine?.let {
@@ -395,7 +437,7 @@ class MainActivity : ComponentActivity() {
         }
     }
 
-    fun onHostButtonClicked(alias: String, name: String, token: String) {
+    fun onHostButtonClicked(alias: String, name: String, token: String, isVideoCall: Boolean) {
         val engine = FlutterEngineCache.getInstance().get("quickom_engine_id")
 //        val testAlias = "8ob37";
 //        val testName = "KinhHost";
@@ -450,7 +492,7 @@ class MainActivity : ComponentActivity() {
                             "remoteAvatar" to remoteAvatar,
                             "groupName" to "Family Group",
                             "groupMember" to mockRemoteUsers.subList(0, 3),
-                            "videoOnStarted" to false,
+                            "videoOnStarted" to isVideoCall,
                             "theme" to "light",
                             "support2K" to true
                         )
@@ -469,7 +511,7 @@ class MainActivity : ComponentActivity() {
         }
     }
 
-    fun onJoinButtonClicked(alias: String, name: String) {
+    fun onJoinButtonClicked(alias: String, name: String, isVideoCall: Boolean) {
         val engine = FlutterEngineCache.getInstance().get("quickom_engine_id")
 //        val testAlias = "088zv";
 //        val testName = "KinhChen";
@@ -502,7 +544,7 @@ class MainActivity : ComponentActivity() {
                         "remoteAvatar" to "https://i.pravatar.cc/400?img=36",
                         "groupName" to "Family Group",
                         "groupMember" to mockRemoteUsers.subList(0, 3),
-                        "videoOnStarted" to false,
+                        "videoOnStarted" to isVideoCall,
                         "theme" to "light",
                         "support2K" to true,
                     )

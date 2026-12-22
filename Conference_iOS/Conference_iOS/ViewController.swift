@@ -160,6 +160,7 @@ struct TVDemoScreen: View {
     @State private var alias: String = "NtSYP"
     @State private var name: String = "Kim Yến"
     @State private var token: String = "0004"
+    @State private var isVideoCall: Bool = true
     
     @State private var userIndex = 0
     @State private var alertMessage: String?
@@ -240,6 +241,22 @@ struct TVDemoScreen: View {
                 }
                 .frame(maxWidth: 300)
                 
+                // Video call checkbox: bỏ tick = cuộc gọi thoại (videoOnStarted = false)
+                Button(action: {
+                    isVideoCall.toggle()
+                }) {
+                    HStack(spacing: 8) {
+                        Image(systemName: isVideoCall ? "checkmark.square.fill" : "square")
+                            .font(.title2)
+                            .foregroundColor(isVideoCall ? .blue : .gray)
+                        Text("Gọi video")
+                            .foregroundColor(.primary)
+                        Spacer()
+                    }
+                }
+                .buttonStyle(.plain)
+                .frame(maxWidth: 300)
+                
                 Spacer().frame(height: 24)
                 
                 // Action Buttons
@@ -312,7 +329,7 @@ struct TVDemoScreen: View {
                     "remoteAvatar": remoteAvatar,
                     "groupName": "Family Group",
                     "groupMember": Array(mockRemoteUsers.prefix(4)),
-                    "videoOnStarted": true,
+                    "videoOnStarted": isVideoCall,
                     "theme": "light",
                     "support2K": true,
                 ]
@@ -354,7 +371,7 @@ struct TVDemoScreen: View {
                 "remoteAvatar": "https://i.pravatar.cc/400?img=36",
                 "groupName": "Family Group",
                 "groupMember": Array(mockRemoteUsers.prefix(4)),
-                "videoOnStarted": true,
+                "videoOnStarted": isVideoCall,
                 "theme": "light",
                 "support2K": true,
             ]
