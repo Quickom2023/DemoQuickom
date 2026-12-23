@@ -217,9 +217,17 @@ class MainActivity : ComponentActivity() {
         var name by remember { mutableStateOf("Kim Yến") }
         var token by remember { mutableStateOf("0004") }
         var isVideoCall by remember { mutableStateOf(false) }
+        var support2K by remember { mutableStateOf(true) }
+        var showVideoStats by remember { mutableStateOf(false) }
 
         val interactionVideoCall = remember { MutableInteractionSource() }
         val isVideoCallFocused by interactionVideoCall.collectIsFocusedAsState()
+
+        val interactionSupport2K = remember { MutableInteractionSource() }
+        val isSupport2KFocused by interactionSupport2K.collectIsFocusedAsState()
+
+        val interactionVideoStats = remember { MutableInteractionSource() }
+        val isVideoStatsFocused by interactionVideoStats.collectIsFocusedAsState()
 
         val interactionHost = remember { MutableInteractionSource() }
         val isHostFocused by interactionHost.collectIsFocusedAsState()
@@ -233,7 +241,7 @@ class MainActivity : ComponentActivity() {
 //            if (permissions.values.all { it }) {
 //                onJoinButtonClicked(alias = alias, name = name);
 //            }
-            onJoinButtonClicked(alias = alias, name = name, isVideoCall = isVideoCall);
+            onJoinButtonClicked(alias = alias, name = name, isVideoCall = isVideoCall, support2K = support2K, showVideoStats = showVideoStats);
         }
 
         val hostLauncher = rememberLauncherForActivityResult(
@@ -242,7 +250,7 @@ class MainActivity : ComponentActivity() {
 //            if (permissions.values.all { it }) {
 //                onHostButtonClicked(alias = alias, name = name, token = token);
 //            }
-            onHostButtonClicked(alias = alias, name = name, token = token, isVideoCall = isVideoCall);
+            onHostButtonClicked(alias = alias, name = name, token = token, isVideoCall = isVideoCall, support2K = support2K, showVideoStats = showVideoStats);
         }
 
         val scrollState = rememberScrollState()
@@ -376,6 +384,64 @@ class MainActivity : ComponentActivity() {
                 Text("Gọi video")
             }
 
+            Spacer(modifier = Modifier.height(8.dp))
+
+            // 2K checkbox: tick = gửi camera 2560x1440 (support2K = true), bỏ tick = 720p
+            Row(
+                verticalAlignment = Alignment.CenterVertically,
+                modifier = Modifier
+                    .fillMaxWidth(0.6f)
+                    .then(
+                        if (isSupport2KFocused) Modifier.border(2.dp, Color.Blue, RoundedCornerShape(8.dp))
+                        else Modifier
+                    )
+                    .toggleable(
+                        value = support2K,
+                        onValueChange = { support2K = it },
+                        role = Role.Checkbox,
+                        interactionSource = interactionSupport2K,
+                        indication = null
+                    )
+                    .padding(horizontal = 8.dp, vertical = 4.dp)
+            ) {
+                Checkbox(
+                    checked = support2K,
+                    onCheckedChange = null,
+                    colors = CheckboxDefaults.colors(checkedColor = Color.Blue)
+                )
+                Spacer(modifier = Modifier.width(8.dp))
+                Text("Hỗ trợ 2K")
+            }
+
+            Spacer(modifier = Modifier.height(8.dp))
+
+            // Hiện độ phân giải + fps trên từng ô video (showVideoStats)
+            Row(
+                verticalAlignment = Alignment.CenterVertically,
+                modifier = Modifier
+                    .fillMaxWidth(0.6f)
+                    .then(
+                        if (isVideoStatsFocused) Modifier.border(2.dp, Color.Blue, RoundedCornerShape(8.dp))
+                        else Modifier
+                    )
+                    .toggleable(
+                        value = showVideoStats,
+                        onValueChange = { showVideoStats = it },
+                        role = Role.Checkbox,
+                        interactionSource = interactionVideoStats,
+                        indication = null
+                    )
+                    .padding(horizontal = 8.dp, vertical = 4.dp)
+            ) {
+                Checkbox(
+                    checked = showVideoStats,
+                    onCheckedChange = null,
+                    colors = CheckboxDefaults.colors(checkedColor = Color.Blue)
+                )
+                Spacer(modifier = Modifier.width(8.dp))
+                Text("Hiện độ phân giải / fps")
+            }
+
             Spacer(modifier = Modifier.height(24.dp))
 
             // Buttons Row
@@ -437,7 +503,7 @@ class MainActivity : ComponentActivity() {
         }
     }
 
-    fun onHostButtonClicked(alias: String, name: String, token: String, isVideoCall: Boolean) {
+    fun onHostButtonClicked(alias: String, name: String, token: String, isVideoCall: Boolean, support2K: Boolean, showVideoStats: Boolean) {
         val engine = FlutterEngineCache.getInstance().get("quickom_engine_id")
 //        val testAlias = "8ob37";
 //        val testName = "KinhHost";
@@ -494,7 +560,8 @@ class MainActivity : ComponentActivity() {
                             "groupMember" to mockRemoteUsers.subList(0, 3),
                             "videoOnStarted" to isVideoCall,
                             "theme" to "light",
-                            "support2K" to true
+                            "support2K" to support2K,
+                            "showVideoStats" to showVideoStats
                         )
                     )
                 }
@@ -511,7 +578,7 @@ class MainActivity : ComponentActivity() {
         }
     }
 
-    fun onJoinButtonClicked(alias: String, name: String, isVideoCall: Boolean) {
+    fun onJoinButtonClicked(alias: String, name: String, isVideoCall: Boolean, support2K: Boolean, showVideoStats: Boolean) {
         val engine = FlutterEngineCache.getInstance().get("quickom_engine_id")
 //        val testAlias = "088zv";
 //        val testName = "KinhChen";
@@ -546,7 +613,8 @@ class MainActivity : ComponentActivity() {
                         "groupMember" to mockRemoteUsers.subList(0, 3),
                         "videoOnStarted" to isVideoCall,
                         "theme" to "light",
-                        "support2K" to true,
+                        "support2K" to support2K,
+                        "showVideoStats" to showVideoStats,
                     )
                 )
             }

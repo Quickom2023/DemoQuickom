@@ -175,6 +175,7 @@ Used when a user wants to start and manage a room. This requires a `token` for a
 * `groupName`: Name of group to call.
 * `groupMember`: List of member (with name and avatar) to call.
 * `support2K`: set true to support 2K video
+* `showVideoStats`: optional, default `false`. Set `true` to show a small label on every video tile with the actual resolution, frame rate and codec of that video (e.g. `720x1280 · 30 fps · H264`), refreshed about every 2 seconds. Your own video shows what is being sent; other participants' videos show what is being received. Intended for testing video quality; leave it off in production.
 * `reconnectTimeout`: maximum time (in seconds, integer) the SDK waits to reconnect after the network is lost, optional. Default `30`, allowed range `10`–`120` (values outside the range are clamped). If the connection is not restored within this time, the conference ends and `onEndConference` is sent with reason `NETWORK`.
 * `contactId`: set contactId in your system
 * `contactList`: input contactList in your system, this is optional
@@ -198,6 +199,7 @@ Used for participants entering an existing room. No token is required.
 * `groupName`: Name of group to call.
 * `groupMember`: List of member (with name and avatar) to call.
 * `support2K`: set true to support 2K video
+* `showVideoStats`: optional, default `false`. Set `true` to show a small label on every video tile with the actual resolution, frame rate and codec of that video (e.g. `720x1280 · 30 fps · H264`), refreshed about every 2 seconds. Your own video shows what is being sent; other participants' videos show what is being received. Intended for testing video quality; leave it off in production.
 * `reconnectTimeout`: maximum time (in seconds, integer) the SDK waits to reconnect after the network is lost, optional. Default `30`, allowed range `10`–`120` (values outside the range are clamped). If the connection is not restored within this time, the conference ends and `onEndConference` is sent with reason `NETWORK`.
 * `contactId`: set contactId in your system, this is optional
 * `contactList`: input contactList in your system, this is optional
@@ -293,6 +295,7 @@ fun onHostButtonClicked(alias: String, name: String, token: String, avatar: Stri
                 "remoteAvatar" to "https://i.pravatar.cc/400?img=14",
                 "videoOnStarted" to true,
                 "support2K" to true,
+                "showVideoStats" to false, // true: show resolution/fps on each video
                 "reconnectTimeout" to 30
             )
         )
@@ -335,6 +338,7 @@ fun startConferenceInBackground(alias: String, name: String, token: String, avat
                 "remoteAvatar" to remoteAvatar,
                 "videoOnStarted" to true,
                 "support2K" to true,
+                "showVideoStats" to false, // true: show resolution/fps on each video
                 "reconnectTimeout" to 30
             )
         )
@@ -720,6 +724,7 @@ private func onHostButtonClicked(alias: String, name: String, token: String) {
                     "remoteName": remoteName,
                     "remoteAvatar": remoteAvatar,
                     "videoOnStarted": true,
+                    "showVideoStats": false, // true: show resolution/fps on each video
                     "reconnectTimeout": 30,
                     "theme": "light"
                 ]

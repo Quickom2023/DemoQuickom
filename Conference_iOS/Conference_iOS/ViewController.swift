@@ -161,6 +161,8 @@ struct TVDemoScreen: View {
     @State private var name: String = "Kim Yến"
     @State private var token: String = "0004"
     @State private var isVideoCall: Bool = true
+    @State private var support2K: Bool = true
+    @State private var showVideoStats: Bool = false
     
     @State private var userIndex = 0
     @State private var alertMessage: String?
@@ -257,6 +259,38 @@ struct TVDemoScreen: View {
                 .buttonStyle(.plain)
                 .frame(maxWidth: 300)
                 
+                // 2K checkbox: tick = gửi camera 2560x1440 (support2K = true), bỏ tick = 720p
+                Button(action: {
+                    support2K.toggle()
+                }) {
+                    HStack(spacing: 8) {
+                        Image(systemName: support2K ? "checkmark.square.fill" : "square")
+                            .font(.title2)
+                            .foregroundColor(support2K ? .blue : .gray)
+                        Text("Hỗ trợ 2K")
+                            .foregroundColor(.primary)
+                        Spacer()
+                    }
+                }
+                .buttonStyle(.plain)
+                .frame(maxWidth: 300)
+                
+                // Hiện độ phân giải + fps trên từng ô video (showVideoStats)
+                Button(action: {
+                    showVideoStats.toggle()
+                }) {
+                    HStack(spacing: 8) {
+                        Image(systemName: showVideoStats ? "checkmark.square.fill" : "square")
+                            .font(.title2)
+                            .foregroundColor(showVideoStats ? .blue : .gray)
+                        Text("Hiện độ phân giải / fps")
+                            .foregroundColor(.primary)
+                        Spacer()
+                    }
+                }
+                .buttonStyle(.plain)
+                .frame(maxWidth: 300)
+                
                 Spacer().frame(height: 24)
                 
                 // Action Buttons
@@ -331,7 +365,8 @@ struct TVDemoScreen: View {
                     "groupMember": Array(mockRemoteUsers.prefix(4)),
                     "videoOnStarted": isVideoCall,
                     "theme": "light",
-                    "support2K": true,
+                    "support2K": support2K,
+                    "showVideoStats": showVideoStats,
                 ]
                 
                 FlutterManager.shared.channel?.invokeMethod("openConference", arguments: arguments)
@@ -373,7 +408,8 @@ struct TVDemoScreen: View {
                 "groupMember": Array(mockRemoteUsers.prefix(4)),
                 "videoOnStarted": isVideoCall,
                 "theme": "light",
-                "support2K": true,
+                "support2K": support2K,
+                "showVideoStats": showVideoStats,
             ]
             
             FlutterManager.shared.channel?.invokeMethod("openConference", arguments: arguments)
