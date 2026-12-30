@@ -189,11 +189,11 @@
         {
           "name": "flutter_release-1.0.aar",
           "url": "flutter_release-1.0.aar",
-          "size": 19434215,
-          "sha512": "efc4f9ba41de2dbb6ce2cb4b59b79debcf3654fdf5770220b14fad0cb421b266d5954fa9036e94fc2e963042ae27899d2da1fad4c05529c5fc631560a9b97724",
-          "sha256": "3250e42dc065a28855b9c8c5287c700dca73ebd1e421445f2bc14127e2fa3829",
-          "sha1": "ba07d6ab0c0d81874b2673d18b18b16626a87e47",
-          "md5": "695836433357518bb5cb5f274a98864f"
+          "size": 19435752,
+          "sha512": "9de87a2e2afe3603334ca5e66ef066235068be197586e575e50ecdd947ba229ec6343a6209e52c7b847e821c0d2e18abeb317940c6bcda3a16d85795e8abe3b2",
+          "sha256": "5f7d170999fecc83f7747996e7edca185ed6b4fb01c537c98097c3f8fe4462f3",
+          "sha1": "132817e7a02f26321d7ec61f81999a5d0274a9fc",
+          "md5": "3b611b3f7b2927ee050f3f48ffda4c99"
         }
       ]
     },
@@ -372,11 +372,11 @@
         {
           "name": "flutter_release-1.0.aar",
           "url": "flutter_release-1.0.aar",
-          "size": 19434215,
-          "sha512": "efc4f9ba41de2dbb6ce2cb4b59b79debcf3654fdf5770220b14fad0cb421b266d5954fa9036e94fc2e963042ae27899d2da1fad4c05529c5fc631560a9b97724",
-          "sha256": "3250e42dc065a28855b9c8c5287c700dca73ebd1e421445f2bc14127e2fa3829",
-          "sha1": "ba07d6ab0c0d81874b2673d18b18b16626a87e47",
-          "md5": "695836433357518bb5cb5f274a98864f"
+          "size": 19435752,
+          "sha512": "9de87a2e2afe3603334ca5e66ef066235068be197586e575e50ecdd947ba229ec6343a6209e52c7b847e821c0d2e18abeb317940c6bcda3a16d85795e8abe3b2",
+          "sha256": "5f7d170999fecc83f7747996e7edca185ed6b4fb01c537c98097c3f8fe4462f3",
+          "sha1": "132817e7a02f26321d7ec61f81999a5d0274a9fc",
+          "md5": "3b611b3f7b2927ee050f3f48ffda4c99"
         }
       ]
     },

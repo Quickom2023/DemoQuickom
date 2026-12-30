@@ -21,6 +21,10 @@ struct AppTheme {
     static let pink40 = Color(red: 0.49, green: 0.322, blue: 0.376)
 }
 
+// URL logo hiện ở thanh nút dưới, phải hợp với theme đang truyền ("light" -> logo tối).
+// Để rỗng thì SDK không hiện logo.
+private let demoLogoUrl = ""
+
 // 2. Giả lập danh sách contact
 private let mockupContactList: [[String: String]] = [
     ["contactName": "iName Jenny", "contactAvatar": "https://i.pravatar.cc/400?img=65", "contactId": "C001"],
@@ -34,6 +38,14 @@ class FlutterManager {
     
     var flutterEngine: FlutterEngine?
     var channel: FlutterMethodChannel?
+
+    // Tick "End call summary": kết thúc cuộc gọi thì hiện màn hình tổng kết của app
+    var showEndCallSummary = true
+    // Thông tin cuộc gọi đang mở, dùng cho màn hình tổng kết
+    var currentCallAlias = ""
+    var currentCallIsVideo = false
+    // SDK có thể báo onEndConference hơn một lần cho cùng một cuộc gọi: chỉ hiện tổng kết một lần
+    var endCallSummaryShown = false
 
     
     private init() {}
@@ -61,10 +73,21 @@ class FlutterManager {
                 result(nil)
             case "onEndConference":
                 let args = call.arguments as? [String: Any]
-                let reason = args?["reason"] as? String ?? ""
-                print("[DemoApp] onEndConference with reason = \(reason)")
-                self?.finishActivityFromFlutter()
-                result(true)
+                let reason = args?["reason"] as? String
+                let durationMs = (args?["duration"] as? NSNumber)?.intValue ?? 0
+                print("[DemoApp] onEndConference with reason = \(reason ?? ""), duration = \(durationMs)")
+                guard let self else { result(true); return }
+                self.finishActivityFromFlutter()
+                if self.showEndCallSummary,
+                   self.endCallSummaryShown || self.presentEndCallSummary(reason: reason, durationMs: durationMs) {
+                    // Tổng kết đã phủ lên màn hình cuộc gọi: trả false để SDK không tự dismiss
+                    // màn hình cuộc gọi (dismiss nó sẽ kéo theo cả màn hình tổng kết).
+                    // Lần báo trùng cũng trả false, nếu không SDK sẽ đóng mất màn tổng kết.
+                    self.endCallSummaryShown = true
+                    result(false)
+                } else {
+                    result(true)
+                }
             case "onShowConference":
                 print("[DemoApp] onShowConference")
                 result(nil)
@@ -125,6 +148,33 @@ class FlutterManager {
     func finishActivityFromFlutter() {
         flutterEngine?.navigationChannel.invokeMethod("setInitialRoute", arguments: "/")
     }
+
+    /// Hiện màn hình tổng kết mờ dần đè lên màn hình cuộc gọi (đang được present),
+    /// nên không lộ màn hình chính ở giữa. Bấm Đóng thì dismiss cả hai cùng lúc.
+    /// Trả về false nếu màn hình cuộc gọi chưa hiện (không có gì để đè lên).
+    private func presentEndCallSummary(reason: String?, durationMs: Int) -> Bool {
+        guard let conferenceVC = flutterEngine?.viewController,
+              conferenceVC.presentingViewController != nil,
+              conferenceVC.presentedViewController == nil else {
+            return false
+        }
+
+        let info = EndCallSummaryInfo(
+            alias: currentCallAlias,
+            isVideoCall: currentCallIsVideo,
+            durationMs: durationMs,
+            reason: reason
+        )
+        let summaryView = EndCallSummaryView(info: info) { [weak conferenceVC] in
+            // Dismiss từ màn hình gốc: gỡ màn cuộc gọi và màn tổng kết trong một lần
+            conferenceVC?.presentingViewController?.dismiss(animated: true)
+        }
+        let summaryVC = UIHostingController(rootView: summaryView)
+        summaryVC.modalPresentationStyle = .fullScreen
+        summaryVC.modalTransitionStyle = .crossDissolve
+        conferenceVC.present(summaryVC, animated: true)
+        return true
+    }
 }
 
 // MARK: - JsonBin Network Service
@@ -163,6 +213,7 @@ struct TVDemoScreen: View {
     @State private var isVideoCall: Bool = true
     @State private var support2K: Bool = true
     @State private var showVideoStats: Bool = false
+    @State private var showEndCallSummary: Bool = FlutterManager.shared.showEndCallSummary
     
     @State private var userIndex = 0
     @State private var alertMessage: String?
@@ -291,6 +342,23 @@ struct TVDemoScreen: View {
                 .buttonStyle(.plain)
                 .frame(maxWidth: 300)
                 
+                // End call summary checkbox: tick = kết thúc cuộc gọi thì hiện màn hình tổng kết
+                Button(action: {
+                    showEndCallSummary.toggle()
+                    FlutterManager.shared.showEndCallSummary = showEndCallSummary
+                }) {
+                    HStack(spacing: 8) {
+                        Image(systemName: showEndCallSummary ? "checkmark.square.fill" : "square")
+                            .font(.title2)
+                            .foregroundColor(showEndCallSummary ? .blue : .gray)
+                        Text("End call summary")
+                            .foregroundColor(.primary)
+                        Spacer()
+                    }
+                }
+                .buttonStyle(.plain)
+                .frame(maxWidth: 300)
+                
                 Spacer().frame(height: 24)
                 
                 // Action Buttons
@@ -367,8 +435,12 @@ struct TVDemoScreen: View {
                     "theme": "light",
                     "support2K": support2K,
                     "showVideoStats": showVideoStats,
+                    "logo": demoLogoUrl,
                 ]
                 
+                FlutterManager.shared.currentCallAlias = testAlias
+                FlutterManager.shared.currentCallIsVideo = isVideoCall
+                FlutterManager.shared.endCallSummaryShown = false
                 FlutterManager.shared.channel?.invokeMethod("openConference", arguments: arguments)
                 
                 presentFlutterViewController()
@@ -410,8 +482,12 @@ struct TVDemoScreen: View {
                 "theme": "light",
                 "support2K": support2K,
                 "showVideoStats": showVideoStats,
+                "logo": demoLogoUrl,
             ]
             
+            FlutterManager.shared.currentCallAlias = testAlias
+            FlutterManager.shared.currentCallIsVideo = isVideoCall
+            FlutterManager.shared.endCallSummaryShown = false
             FlutterManager.shared.channel?.invokeMethod("openConference", arguments: arguments)
             
             presentFlutterViewController()

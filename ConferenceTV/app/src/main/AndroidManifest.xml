@@ -51,6 +51,10 @@
         <activity android:name="io.flutter.embedding.android.FlutterActivity"
             android:hardwareAccelerated="true"/>
         <activity
+            android:name=".EndCallSummaryActivity"
+            android:exported="false"
+            android:theme="@style/Theme.AppCompat.NoActionBar" />
+        <activity
             android:name=".ConferenceActivity"
             android:exported="false"
             android:theme="@style/Theme.AppCompat.NoActionBar" />

@@ -1,5 +1,6 @@
 package com.beowulfchain.conferencetv.demoapp
 import android.Manifest
+import android.app.ActivityOptions
 import android.content.Context
 import android.media.AudioDeviceInfo
 import android.media.AudioManager
@@ -70,8 +71,21 @@ import org.json.JSONObject
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 
+// URL logo hiện ở thanh nút dưới, phải hợp với theme đang truyền ("light" -> logo tối).
+// Để rỗng thì SDK không hiện logo.
+private const val DEMO_LOGO_URL = ""
+
 class MainActivity : ComponentActivity() {
     private var userIndex = 0
+
+    // Tick "End call summary": kết thúc cuộc gọi thì hiện màn hình tổng kết của app
+    private var showEndCallSummary by mutableStateOf(true)
+
+    // Thông tin cuộc gọi đang mở, dùng cho màn hình tổng kết
+    private var currentCallAlias = ""
+    private var currentCallIsVideo = false
+    // SDK có thể báo onEndConference hơn một lần cho cùng một cuộc gọi: chỉ hiện tổng kết một lần
+    private var endCallSummaryShown = false
 
     private val mockRemoteUsers = listOf(
         mapOf("name" to "Hoàng Hà", "avatar" to "https://i.pravatar.cc/400?img=14"),
@@ -128,8 +142,16 @@ class MainActivity : ComponentActivity() {
                         result.success(null)
                     }
                     "onEndConference" -> {
-                        val reason = call.argument<String>("reason") ?: ""
-                        Log.d("DemoApp", "onEndConference with reason = $reason")
+                        val reason = call.argument<String>("reason")
+                        val durationMs = (call.argument<Any>("duration") as? Number)?.toLong() ?: 0L
+                        Log.d("DemoApp", "onEndConference with reason = $reason, duration = $durationMs")
+                        if (showEndCallSummary && !endCallSummaryShown) {
+                            endCallSummaryShown = true
+                            // Mở tổng kết TRƯỚC khi trả kết quả: nó phủ lên FlutterActivity,
+                            // sau đó SDK mới đóng FlutterActivity ở bên dưới (không nhìn thấy),
+                            // nên không bị chớp màn hình chính giữa hai màn.
+                            openEndCallSummary(reason = reason, durationMs = durationMs)
+                        }
                         finishActivityFromFlutter()
                         result.success(true)
                     }
@@ -204,6 +226,19 @@ class MainActivity : ComponentActivity() {
         startupSDK();
     }
 
+    private fun openEndCallSummary(reason: String?, durationMs: Long) {
+        val intent = EndCallSummaryActivity.newIntent(
+            context = this,
+            alias = currentCallAlias,
+            isVideoCall = currentCallIsVideo,
+            durationMs = durationMs,
+            reason = reason,
+        )
+        // Màn tổng kết mờ dần lên trên màn cuộc gọi; màn cuộc gọi đứng yên (exit = 0)
+        val options = ActivityOptions.makeCustomAnimation(this, android.R.anim.fade_in, 0)
+        startActivity(intent, options.toBundle())
+    }
+
     private fun finishActivityFromFlutter() {
         val engine = FlutterEngineCache.getInstance().get("quickom_engine_id")
         engine?.navigationChannel?.setInitialRoute("/")
@@ -228,6 +263,9 @@ class MainActivity : ComponentActivity() {
 
         val interactionVideoStats = remember { MutableInteractionSource() }
         val isVideoStatsFocused by interactionVideoStats.collectIsFocusedAsState()
+
+        val interactionEndCallSummary = remember { MutableInteractionSource() }
+        val isEndCallSummaryFocused by interactionEndCallSummary.collectIsFocusedAsState()
 
         val interactionHost = remember { MutableInteractionSource() }
         val isHostFocused by interactionHost.collectIsFocusedAsState()
@@ -442,6 +480,35 @@ class MainActivity : ComponentActivity() {
                 Text("Hiện độ phân giải / fps")
             }
 
+            Spacer(modifier = Modifier.height(8.dp))
+
+            // End call summary checkbox: tick = kết thúc cuộc gọi thì hiện màn hình tổng kết
+            Row(
+                verticalAlignment = Alignment.CenterVertically,
+                modifier = Modifier
+                    .fillMaxWidth(0.6f)
+                    .then(
+                        if (isEndCallSummaryFocused) Modifier.border(2.dp, Color.Blue, RoundedCornerShape(8.dp))
+                        else Modifier
+                    )
+                    .toggleable(
+                        value = showEndCallSummary,
+                        onValueChange = { showEndCallSummary = it },
+                        role = Role.Checkbox,
+                        interactionSource = interactionEndCallSummary,
+                        indication = null
+                    )
+                    .padding(horizontal = 8.dp, vertical = 4.dp)
+            ) {
+                Checkbox(
+                    checked = showEndCallSummary,
+                    onCheckedChange = null,
+                    colors = CheckboxDefaults.colors(checkedColor = Color.Blue)
+                )
+                Spacer(modifier = Modifier.width(8.dp))
+                Text("End call summary")
+            }
+
             Spacer(modifier = Modifier.height(24.dp))
 
             // Buttons Row
@@ -539,6 +606,9 @@ class MainActivity : ComponentActivity() {
                 val localAvatar = localUser["avatar"]
 
                 Log.d("DemoApp", "onHostButtonClicked, testAlias = $testAlias, testName = $testName, testToken = $testToken")
+                currentCallAlias = testAlias
+                currentCallIsVideo = isVideoCall
+                endCallSummaryShown = false
                 engine?.let {
                     // Send data to Flutter before hand
                     // "quickom/conference" must match with channel in Flutter side
@@ -561,7 +631,8 @@ class MainActivity : ComponentActivity() {
                             "videoOnStarted" to isVideoCall,
                             "theme" to "light",
                             "support2K" to support2K,
-                            "showVideoStats" to showVideoStats
+                            "showVideoStats" to showVideoStats,
+                            "logo" to DEMO_LOGO_URL,
                         )
                     )
                 }
@@ -593,6 +664,9 @@ class MainActivity : ComponentActivity() {
 
         if (testAlias.isNotEmpty()) {
             Log.d("DemoApp", "onHostButtonClicked, testAlias = $testAlias, testName = $testName")
+            currentCallAlias = testAlias
+            currentCallIsVideo = isVideoCall
+            endCallSummaryShown = false
             engine?.let {
                 // Send data to Flutter before hand
                 // "quickom/conference" must match with channel in Flutter side
@@ -615,6 +689,7 @@ class MainActivity : ComponentActivity() {
                         "theme" to "light",
                         "support2K" to support2K,
                         "showVideoStats" to showVideoStats,
+                        "logo" to DEMO_LOGO_URL,
                     )
                 )
             }

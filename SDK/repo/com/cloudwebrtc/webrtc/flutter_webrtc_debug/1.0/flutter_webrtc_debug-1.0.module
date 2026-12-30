@@ -35,11 +35,11 @@
         {
           "name": "flutter_webrtc_debug-1.0.aar",
           "url": "flutter_webrtc_debug-1.0.aar",
-          "size": 236550,
-          "sha512": "e58cf354f4be0c7492f9e5b56613c0eb65968f41da33cbe84226ff959697e295327bbe94dc4b7b5fdfa9f04ffdc161096e45a3747f2ea3f82b061a2b1b77fdbf",
-          "sha256": "103ac013c52160780ba5518c4bf9a3bf2cc9aaa3d47759783fc3b944d799052c",
-          "sha1": "b9e8f5433a636545b05d3757348454fbce112921",
-          "md5": "c45be099d41db9f1e415f44884aa2d51"
+          "size": 236753,
+          "sha512": "55f311a602dcf3677321ef8be6e13533e7dcddf36b5dc1e3be8b192192e316486d9a3b43c80640ee25a4308c6364ee2f194a3615e99e855c88eb868965d08b3e",
+          "sha256": "1a5b90f01f469167194ada2c43d6567d96dad98ecdcbb0f0f3b2e053965b19ac",
+          "sha1": "e10384ce1668996f0aebe31068361bd4ccb406ed",
+          "md5": "26590a8ee71eb93367b161d38d5575d8"
         }
       ]
     },
@@ -92,11 +92,11 @@
         {
           "name": "flutter_webrtc_debug-1.0.aar",
           "url": "flutter_webrtc_debug-1.0.aar",
-          "size": 236550,
-          "sha512": "e58cf354f4be0c7492f9e5b56613c0eb65968f41da33cbe84226ff959697e295327bbe94dc4b7b5fdfa9f04ffdc161096e45a3747f2ea3f82b061a2b1b77fdbf",
-          "sha256": "103ac013c52160780ba5518c4bf9a3bf2cc9aaa3d47759783fc3b944d799052c",
-          "sha1": "b9e8f5433a636545b05d3757348454fbce112921",
-          "md5": "c45be099d41db9f1e415f44884aa2d51"
+          "size": 236753,
+          "sha512": "55f311a602dcf3677321ef8be6e13533e7dcddf36b5dc1e3be8b192192e316486d9a3b43c80640ee25a4308c6364ee2f194a3615e99e855c88eb868965d08b3e",
+          "sha256": "1a5b90f01f469167194ada2c43d6567d96dad98ecdcbb0f0f3b2e053965b19ac",
+          "sha1": "e10384ce1668996f0aebe31068361bd4ccb406ed",
+          "md5": "26590a8ee71eb93367b161d38d5575d8"
         }
       ]
     },
@@ -112,11 +112,11 @@
         {
           "name": "flutter_webrtc_debug-1.0-sources.jar",
           "url": "flutter_webrtc_debug-1.0-sources.jar",
-          "size": 107017,
-          "sha512": "ac7160e97c7dde0a42cedb79d7194d36e2e1848937d78b00864a25bd04dd34645452ad27babdae53b4f3de5628b6cf874407f87f15ae19070e02052c6649d86f",
-          "sha256": "b2470666036285a198cb908ec0929f18c5f38c3f3dc9223fe311f76d791dff8c",
-          "sha1": "e58f961cab0133cc1f819066498361c4106cb093",
-          "md5": "f29b8a0386e3468e3bd0622f77d15b86"
+          "size": 107216,
+          "sha512": "0392f21aec9ee02fe953f45d3452ebbfbc19d50b988b3a7e80f56cfaf563beaeeb84dc3e73f3d5f55a994cddf068070bdb290e22767ec8d1a7e3df0575bc68b9",
+          "sha256": "a2d59187e8341fedd58158c236fd85520819989c09866f7abce27d726b5d325b",
+          "sha1": "051666906a3422cdf41115c349b50c4164a8c5d3",
+          "md5": "24333b843a8d18331b561520801b3d55"
         }
       ]
     },
